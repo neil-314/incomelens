@@ -2,7 +2,7 @@
 
 Understand monthly income, recurring payment sources and cash flow, with rules you can inspect. A server-rendered **Python 3.12 / FastAPI** app using Plaid Sandbox.
 
-**Live app:** https://income-lens-neil.vercel.app
+**Live app:** https://income-lens-app.vercel.app
 
 ## What to do in the app
 
